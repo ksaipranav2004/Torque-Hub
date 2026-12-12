@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TorqueHub Spares
 
 TorqueHub Spares is a responsive e-commerce web application designed for sports-bike spare parts and accessories. It provides a searchable product catalogue, an interactive motorcycle explorer, a product assistance chatbot and a dedicated admin dashboard.
@@ -79,3 +80,6 @@ Future improvements include a centralized database, secure backend authenticatio
 
 ## Customer reports
 The storefront support form records email, phone, issue description and submission time. Admins can review reports, update status and write internal notes. Reports use localStorage and are not transmitted or shared across browsers.
+=======
+# Torque-Hub
+>>>>>>> 9d842d990d173f63677dc76bfd9dbcd6440e61f8
