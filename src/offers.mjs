@@ -1,0 +1,2 @@
+export const defaultOffers=[{min:1000,percent:5,strict:false},{min:2000,percent:10,strict:false},{min:5000,percent:25,strict:true}];
+export function calculateBill(subtotal,offers){const percent=Math.max(0,...offers.filter(o=>o.strict?subtotal>o.min:subtotal>=o.min).map(o=>o.percent));const discount=Math.round(subtotal*percent)/100;const delivery=subtotal>=1000||subtotal===0?0:60;return {percent,discount,delivery,total:Math.round((subtotal-discount+delivery)*100)/100};}
